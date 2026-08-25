@@ -1,0 +1,6 @@
+{
+  "name": "Kundu Holidays & Events",
+  "description": "Professional Tour & Travel Company website for Kundu Holidays & Events featuring domestic and international tours, booking enquiry forms, curated galleries, and travel planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
